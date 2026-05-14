@@ -1,0 +1,14 @@
+E:\Ahmed Fergany\Faculty\Next\Technical\Exams\Exam\OOPSystem2\bin\Debug\net9.0\OOPSystem2.exe
+E:\Ahmed Fergany\Faculty\Next\Technical\Exams\Exam\OOPSystem2\bin\Debug\net9.0\OOPSystem2.deps.json
+E:\Ahmed Fergany\Faculty\Next\Technical\Exams\Exam\OOPSystem2\bin\Debug\net9.0\OOPSystem2.runtimeconfig.json
+E:\Ahmed Fergany\Faculty\Next\Technical\Exams\Exam\OOPSystem2\bin\Debug\net9.0\OOPSystem2.dll
+E:\Ahmed Fergany\Faculty\Next\Technical\Exams\Exam\OOPSystem2\bin\Debug\net9.0\OOPSystem2.pdb
+E:\Ahmed Fergany\Faculty\Next\Technical\Exams\Exam\OOPSystem2\obj\Debug\net9.0\OOPSystem2.GeneratedMSBuildEditorConfig.editorconfig
+E:\Ahmed Fergany\Faculty\Next\Technical\Exams\Exam\OOPSystem2\obj\Debug\net9.0\OOPSystem2.AssemblyInfoInputs.cache
+E:\Ahmed Fergany\Faculty\Next\Technical\Exams\Exam\OOPSystem2\obj\Debug\net9.0\OOPSystem2.AssemblyInfo.cs
+E:\Ahmed Fergany\Faculty\Next\Technical\Exams\Exam\OOPSystem2\obj\Debug\net9.0\OOPSystem2.csproj.CoreCompileInputs.cache
+E:\Ahmed Fergany\Faculty\Next\Technical\Exams\Exam\OOPSystem2\obj\Debug\net9.0\OOPSystem2.dll
+E:\Ahmed Fergany\Faculty\Next\Technical\Exams\Exam\OOPSystem2\obj\Debug\net9.0\refint\OOPSystem2.dll
+E:\Ahmed Fergany\Faculty\Next\Technical\Exams\Exam\OOPSystem2\obj\Debug\net9.0\OOPSystem2.pdb
+E:\Ahmed Fergany\Faculty\Next\Technical\Exams\Exam\OOPSystem2\obj\Debug\net9.0\OOPSystem2.genruntimeconfig.cache
+E:\Ahmed Fergany\Faculty\Next\Technical\Exams\Exam\OOPSystem2\obj\Debug\net9.0\ref\OOPSystem2.dll

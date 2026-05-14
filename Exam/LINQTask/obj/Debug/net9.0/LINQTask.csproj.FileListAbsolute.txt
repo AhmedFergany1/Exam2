@@ -1,0 +1,14 @@
+E:\Ahmed Fergany\Faculty\Next\Technical\Exams\Exam\LINQTask\bin\Debug\net9.0\LINQTask.exe
+E:\Ahmed Fergany\Faculty\Next\Technical\Exams\Exam\LINQTask\bin\Debug\net9.0\LINQTask.deps.json
+E:\Ahmed Fergany\Faculty\Next\Technical\Exams\Exam\LINQTask\bin\Debug\net9.0\LINQTask.runtimeconfig.json
+E:\Ahmed Fergany\Faculty\Next\Technical\Exams\Exam\LINQTask\bin\Debug\net9.0\LINQTask.dll
+E:\Ahmed Fergany\Faculty\Next\Technical\Exams\Exam\LINQTask\bin\Debug\net9.0\LINQTask.pdb
+E:\Ahmed Fergany\Faculty\Next\Technical\Exams\Exam\LINQTask\obj\Debug\net9.0\LINQTask.GeneratedMSBuildEditorConfig.editorconfig
+E:\Ahmed Fergany\Faculty\Next\Technical\Exams\Exam\LINQTask\obj\Debug\net9.0\LINQTask.AssemblyInfoInputs.cache
+E:\Ahmed Fergany\Faculty\Next\Technical\Exams\Exam\LINQTask\obj\Debug\net9.0\LINQTask.AssemblyInfo.cs
+E:\Ahmed Fergany\Faculty\Next\Technical\Exams\Exam\LINQTask\obj\Debug\net9.0\LINQTask.csproj.CoreCompileInputs.cache
+E:\Ahmed Fergany\Faculty\Next\Technical\Exams\Exam\LINQTask\obj\Debug\net9.0\LINQTask.dll
+E:\Ahmed Fergany\Faculty\Next\Technical\Exams\Exam\LINQTask\obj\Debug\net9.0\refint\LINQTask.dll
+E:\Ahmed Fergany\Faculty\Next\Technical\Exams\Exam\LINQTask\obj\Debug\net9.0\LINQTask.pdb
+E:\Ahmed Fergany\Faculty\Next\Technical\Exams\Exam\LINQTask\obj\Debug\net9.0\LINQTask.genruntimeconfig.cache
+E:\Ahmed Fergany\Faculty\Next\Technical\Exams\Exam\LINQTask\obj\Debug\net9.0\ref\LINQTask.dll

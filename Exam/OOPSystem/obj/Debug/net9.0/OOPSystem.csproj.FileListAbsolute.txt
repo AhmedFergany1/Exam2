@@ -1,0 +1,11 @@
+E:\Ahmed Fergany\Faculty\Next\Technical\Exams\Exam\OOPSystem\bin\Debug\net9.0\OOPSystem.deps.json
+E:\Ahmed Fergany\Faculty\Next\Technical\Exams\Exam\OOPSystem\bin\Debug\net9.0\OOPSystem.dll
+E:\Ahmed Fergany\Faculty\Next\Technical\Exams\Exam\OOPSystem\bin\Debug\net9.0\OOPSystem.pdb
+E:\Ahmed Fergany\Faculty\Next\Technical\Exams\Exam\OOPSystem\obj\Debug\net9.0\OOPSystem.GeneratedMSBuildEditorConfig.editorconfig
+E:\Ahmed Fergany\Faculty\Next\Technical\Exams\Exam\OOPSystem\obj\Debug\net9.0\OOPSystem.AssemblyInfoInputs.cache
+E:\Ahmed Fergany\Faculty\Next\Technical\Exams\Exam\OOPSystem\obj\Debug\net9.0\OOPSystem.AssemblyInfo.cs
+E:\Ahmed Fergany\Faculty\Next\Technical\Exams\Exam\OOPSystem\obj\Debug\net9.0\OOPSystem.csproj.CoreCompileInputs.cache
+E:\Ahmed Fergany\Faculty\Next\Technical\Exams\Exam\OOPSystem\obj\Debug\net9.0\OOPSystem.dll
+E:\Ahmed Fergany\Faculty\Next\Technical\Exams\Exam\OOPSystem\obj\Debug\net9.0\refint\OOPSystem.dll
+E:\Ahmed Fergany\Faculty\Next\Technical\Exams\Exam\OOPSystem\obj\Debug\net9.0\OOPSystem.pdb
+E:\Ahmed Fergany\Faculty\Next\Technical\Exams\Exam\OOPSystem\obj\Debug\net9.0\ref\OOPSystem.dll
